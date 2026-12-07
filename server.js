@@ -1,5 +1,5 @@
 const fs = require('fs');
-const s = require('http').createServer((req, res) => res.end('ok'));
+const s = require('http').createServer((req, res) => res.end('ok2'));
 const p = process.env.SOCKET;
 if (p) {
   try { fs.unlinkSync(p); } catch (e) {}
